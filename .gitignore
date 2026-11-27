@@ -6,3 +6,4 @@ Saved/
 *.sln
 *.suo
 Content/Developers/
+Build/Windows/FileOpenOrder/
